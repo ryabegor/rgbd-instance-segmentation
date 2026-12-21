@@ -221,3 +221,36 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# RGB-D instance segmentation project
+
+# IDE settings
+.vscode/
+.idea/
+
+# Local environments and secrets
+.env.*
+!.env.example
+
+# Datasets
+/data/*
+!/data/README.md
+
+# Model weights
+/models/*
+!/models/README.md
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+
+# Generated experiment outputs
+/results/*
+!/results/.gitkeep
+
+# Temporary files
+*.tmp
+Thumbs.db
+.DS_Store
+
