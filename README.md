@@ -85,3 +85,18 @@ Geometry-aware refinement for RGB-D unseen object instance segmentation.
 Подробное описание, инструкция по запуску и результаты
 технической проверки приведены в
 [документации симуляции](docs/simulation.md).
+
+## Модели объектов YCB
+
+Для формирования сцен используются шесть моделей
+из YCB Object and Model Set.
+
+Автоматическая загрузка моделей:
+
+python scripts/download_ycb.py
+
+Получение RGB-D данных:
+
+python -m scripts.test_ycb_rgbd
+
+[Описание датасета и результаты симуляции](docs/ycb_dataset.md).
